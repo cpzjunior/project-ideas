@@ -6,32 +6,32 @@ Reorganize the federal public administration around permanent ministries, with c
 
 The proposal is based on three fundamental principles:
 
-- **Institutional stability:** ministries represent permanent areas of state activity and should not be modified with every new administration to accommodate political alliances or distribute positions.
-- **Administrative flexibility:** secretariats, departments, coordination offices, and other internal units may be reorganized by the Executive Branch, while respecting each ministry's legal responsibilities and ensuring the continuity of administrative duties.
-- **Regional decentralization:** each ministry should have its own regional coordination structures, distributing its administrative capacity throughout the national territory rather than concentrating planning, monitoring, and operational decision-making exclusively in Brasília.
+- Institutional stability: ministries represent permanent areas of state activity and should not be modified with every new administration to accommodate political alliances or distribute positions.
+- Administrative flexibility: secretariats, departments, coordination offices, and other internal units may be reorganized by the Executive Branch, while respecting each ministry's legal responsibilities and ensuring the continuity of administrative duties.
+- Regional decentralization: each ministry should have its own regional coordination structures, distributing its administrative capacity throughout the national territory rather than concentrating planning, monitoring, and operational decision-making exclusively in Brasília.
 
 The ministerial structure would consist of 20 ministries:
 
-1. **Ministry of Economy and Finance:** economic, fiscal, and tax policy, revenue collection, public debt, and federal financial administration.
-2. **Ministry of Planning and Public Management:** national planning, budgeting, personnel management, federal administration, procurement, public assets, administrative modernization, public policy evaluation, and Digital Government.
-3. **Ministry of Government Coordination and Integration:** coordination of the presidential agenda, integration among ministries, liaison with the National Congress, states and municipalities, monitoring of government priorities, and institutional government communications.
-4. **Ministry of Agriculture and Rural Development:** agriculture, livestock, agribusiness, family farming, agrarian reform, food supply, fisheries, and aquaculture.
-5. **Ministry of Social Protection:** social security, social assistance, income transfers, poverty reduction, food security, and social housing.
-6. **Ministry of Citizenship:** public transparency aimed at citizens, access to government information, public data, social participation, social oversight, civic inclusion, policies for women, racial equality, and policies for Indigenous peoples.
-7. **Ministry of Education:** early childhood, primary and secondary, vocational, and higher education, universities, and educational development.
-8. **Ministry of Health:** public health, the Unified Health System (SUS), healthcare, health surveillance, and epidemiological surveillance.
-9. **Ministry of Justice:** legal policy, human rights, access to justice, legal cooperation, prison policy, migration, and refugees.
-10. **Ministry of Public Security:** national security policy, police integration, Federal Police, Federal Highway Police, intelligence, and organized crime prevention and enforcement.
-11. **Ministry of Defense:** national defense, Armed Forces, territorial sovereignty, and defense industry.
-12. **Ministry of Foreign Affairs:** foreign policy, diplomacy, international representation, and international cooperation.
-13. **Ministry of Infrastructure, Transport and Communications:** highways, railways, ports, airports, waterway transport, national logistics, telecommunications, broadcasting, connectivity, and communications infrastructure.
-14. **Ministry of Regional Development and Cities:** national regional development policy, reduction of regional inequalities, national urban planning, metropolitan development, basic sanitation, urban mobility, urban infrastructure, and technical and financial support for city development.
-15. **Ministry of the Environment:** environmental conservation, biodiversity, forests, environmental enforcement, ecosystem protection, and climate policy.
-16. **Ministry of Natural Resources, Energy and Mining:** economic development of natural resources, water resource management and planning, electricity, oil, gas, renewable energy sources, and mining.
-17. **Ministry of Industry, Trade and Services:** industrial policy, domestic and foreign trade, services, entrepreneurship, productivity, competitiveness, business development, and tourism.
-18. **Ministry of Science and Technology:** scientific research, innovation, technological development, and research infrastructure.
-19. **Ministry of Culture, Sports and Leisure:** cultural heritage, arts, the creative economy, cultural diversity, access to culture, educational sports, sports participation, physical activity, high-performance sports, leisure, and cultural and sports infrastructure.
-20. **Ministry of Labor:** employment, labor relations, labor inspection, professional training, and occupational safety.
+1. Ministry of Economy and Finance: economic, fiscal, and tax policy, revenue collection, public debt, and federal financial administration.
+2. Ministry of Planning and Public Management: national planning, budgeting, personnel management, federal administration, procurement, public assets, administrative modernization, public policy evaluation, and Digital Government.
+3. Ministry of Government Coordination and Integration: coordination of the presidential agenda, integration among ministries, liaison with the National Congress, states and municipalities, monitoring of government priorities, and institutional government communications.
+4. Ministry of Agriculture and Rural Development: agriculture, livestock, agribusiness, family farming, agrarian reform, food supply, fisheries, and aquaculture.
+5. Ministry of Social Protection: social security, social assistance, income transfers, poverty reduction, food security, and social housing.
+6. Ministry of Citizenship: public transparency aimed at citizens, access to government information, public data, social participation, social oversight, civic inclusion, policies for women, racial equality, and policies for Indigenous peoples.
+7. Ministry of Education: early childhood, primary and secondary, vocational, and higher education, universities, and educational development.
+8. Ministry of Health: public health, the Unified Health System (SUS), healthcare, health surveillance, and epidemiological surveillance.
+9. Ministry of Justice: legal policy, human rights, access to justice, legal cooperation, prison policy, migration, and refugees.
+10. Ministry of Public Security: national security policy, police integration, Federal Police, Federal Highway Police, intelligence, and organized crime prevention and enforcement.
+11. Ministry of Defense: national defense, Armed Forces, territorial sovereignty, and defense industry.
+12. Ministry of Foreign Affairs: foreign policy, diplomacy, international representation, and international cooperation.
+13. Ministry of Infrastructure, Transport and Communications: highways, railways, ports, airports, waterway transport, national logistics, telecommunications, broadcasting, connectivity, and communications infrastructure.
+14. Ministry of Regional Development and Cities: national regional development policy, reduction of regional inequalities, national urban planning, metropolitan development, basic sanitation, urban mobility, urban infrastructure, and technical and financial support for city development.
+15. Ministry of the Environment: environmental conservation, biodiversity, forests, environmental enforcement, ecosystem protection, and climate policy.
+16. Ministry of Natural Resources, Energy and Mining: economic development of natural resources, water resource management and planning, electricity, oil, gas, renewable energy sources, and mining.
+17. Ministry of Industry, Trade and Services: industrial policy, domestic and foreign trade, services, entrepreneurship, productivity, competitiveness, business development, and tourism.
+18. Ministry of Science and Technology: scientific research, innovation, technological development, and research infrastructure.
+19. Ministry of Culture, Sports and Leisure: cultural heritage, arts, the creative economy, cultural diversity, access to culture, educational sports, sports participation, physical activity, high-performance sports, leisure, and cultural and sports infrastructure.
+20. Ministry of Labor: employment, labor relations, labor inspection, professional training, and occupational safety.
 
 The Office of the Comptroller General (CGU) would remain the central internal control body, directly linked to the Office of the President of the Republic, with its own responsibilities and technical autonomy, outside the structure of the sectoral ministries.
 
@@ -69,16 +69,16 @@ Regional decentralization does not mean fragmenting national policies or creatin
 
 ## 3. Expected Benefits
 
-- **Institutional continuity:** reduction of structural changes driven by short-term political interests.
-- **Clear responsibilities:** more stable and clearly defined ministerial responsibilities, reducing overlaps and conflicts.
-- **Administrative flexibility:** the ability to reorganize internal structures without constantly changing the fundamental structure of the State.
-- **Decentralized management:** greater capacity to monitor and coordinate public policies outside Brasília.
-- **Greater understanding of regional realities:** closer interaction between federal administration and local needs.
-- **Operational agility:** fewer administrative steps and shorter distances when resolving implementation problems.
-- **Improved intergovernmental coordination:** permanent channels of communication between federal agencies, states, and municipalities.
-- **Greater territorial integration:** the ability to identify problems shared by different federal agencies within the same region.
-- **Administrative accountability:** clearer identification of the units responsible for monitoring results and resolving difficulties.
-- **Better use of public resources:** the ability to distribute teams, structures, and resources according to the needs of each territory.
+- Institutional continuity: reduction of structural changes driven by short-term political interests.
+- Clear responsibilities: more stable and clearly defined ministerial responsibilities, reducing overlaps and conflicts.
+- Administrative flexibility: the ability to reorganize internal structures without constantly changing the fundamental structure of the State.
+- Decentralized management: greater capacity to monitor and coordinate public policies outside Brasília.
+- Greater understanding of regional realities: closer interaction between federal administration and local needs.
+- Operational agility: fewer administrative steps and shorter distances when resolving implementation problems.
+- Improved intergovernmental coordination: permanent channels of communication between federal agencies, states, and municipalities.
+- Greater territorial integration: the ability to identify problems shared by different federal agencies within the same region.
+- Administrative accountability: clearer identification of the units responsible for monitoring results and resolving difficulties.
+- Better use of public resources: the ability to distribute teams, structures, and resources according to the needs of each territory.
 
 ## 4. Potential Impacts
 
@@ -96,14 +96,14 @@ The proposal could be implemented gradually, starting with the legal definition 
 
 The main challenges would be:
 
-- **Legislative adjustments:** establishing each ministry's essential responsibilities and limits of authority by law.
-- **Administrative transition:** ensuring that structural changes do not interrupt existing services, contracts, projects, or obligations.
-- **Responsible decentralization:** defining the responsibilities and limits of autonomy of regional coordination offices.
-- **Administrative integration:** creating communication and cooperation mechanisms between central and regional structures.
-- **Personnel management:** distributing qualified teams throughout the national territory while avoiding excessive concentration of civil servants in the federal capital.
-- **Technological infrastructure:** ensuring integrated systems, shared data, and tools for monitoring regional implementation.
-- **Oversight and evaluation:** establishing indicators and accountability mechanisms to monitor the results of regional units.
-- **Fiscal responsibility:** sizing structures according to budget availability and making use, whenever possible, of existing federal facilities and units.
+- Legislative adjustments: establishing each ministry's essential responsibilities and limits of authority by law.
+- Administrative transition: ensuring that structural changes do not interrupt existing services, contracts, projects, or obligations.
+- Responsible decentralization: defining the responsibilities and limits of autonomy of regional coordination offices.
+- Administrative integration: creating communication and cooperation mechanisms between central and regional structures.
+- Personnel management: distributing qualified teams throughout the national territory while avoiding excessive concentration of civil servants in the federal capital.
+- Technological infrastructure: ensuring integrated systems, shared data, and tools for monitoring regional implementation.
+- Oversight and evaluation: establishing indicators and accountability mechanisms to monitor the results of regional units.
+- Fiscal responsibility: sizing structures according to budget availability and making use, whenever possible, of existing federal facilities and units.
 
 Implementation could take place in stages, with pilot projects in selected ministries and regions, followed by evaluation and gradual expansion.
 
