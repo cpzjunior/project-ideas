@@ -1,4 +1,5 @@
-🇺🇸 [English](CONTRIBUTING.md) | 🇧🇷 [Português](CONTRIBUTING.pt-BR.md)
+| 🇺🇸 [en](CONTRIBUTING.md) | 🇧🇷 [pt-BR](CONTRIBUTING.pt-BR.md) |
+|---|---|
 
 # Contributing
 
