@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # The Debt Collector: Dead Assets Pay No Debts
 
 ## Conceito

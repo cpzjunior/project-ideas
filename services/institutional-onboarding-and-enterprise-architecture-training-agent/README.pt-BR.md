@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Agente de Onboarding Institucional e Capacitação em Arquitetura Corporativa
 
 ## Descrição

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Agricultural Supplier Discovery, Comparison, and Procurement Platform
 
 ## Description

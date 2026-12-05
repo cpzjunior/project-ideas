@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Pension Reform with Individual Capitalization and Social Protection
 
 ## 1. Idea

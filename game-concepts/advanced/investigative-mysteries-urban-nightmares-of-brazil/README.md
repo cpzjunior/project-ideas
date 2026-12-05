@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Investigative Mysteries: Urban Nightmares of Brazil
 
 ## Concept

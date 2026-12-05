@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Lei de Prevenção à Manipulação do Mercado de Criptoativos
 
 ## 1. Ideia

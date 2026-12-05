@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # The Swap Meet: One Man's Trash is Your Treasure
 
 ## Conceito

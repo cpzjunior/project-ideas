@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Programa Nacional de Benefícios Sociais Unificados
 
 ## 1. Ideia

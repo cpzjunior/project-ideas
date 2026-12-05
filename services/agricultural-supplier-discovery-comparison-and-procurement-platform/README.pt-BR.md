@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma de Descoberta, Comparação e Contratação de Fornecedores Agrícolas
 
 ## Descrição

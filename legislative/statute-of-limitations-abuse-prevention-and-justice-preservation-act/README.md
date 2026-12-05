@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Statute of Limitations Abuse Prevention and Justice Preservation Act
 
 ## 1. Idea

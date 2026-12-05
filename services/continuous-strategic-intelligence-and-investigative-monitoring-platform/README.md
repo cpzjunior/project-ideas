@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Continuous Strategic Intelligence and Investigative Monitoring Platform
 
 ## Description

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Electoral Financing Reform and Lobbying Transparency
 
 ## 1. Proposal

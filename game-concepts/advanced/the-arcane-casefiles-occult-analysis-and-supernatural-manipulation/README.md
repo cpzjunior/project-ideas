@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # The Arcane Casefiles: Occult Analysis and Supernatural Manipulation
 
 ## Concept

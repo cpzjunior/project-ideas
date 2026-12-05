@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Infinite Backrooms Manager: Entity-Proof Audit
 
 ## Conceito

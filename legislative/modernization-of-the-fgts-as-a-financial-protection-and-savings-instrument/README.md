@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Modernization of the FGTS as a Financial Protection and Savings Instrument
 
 ## 1. Idea

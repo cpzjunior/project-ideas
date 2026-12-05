@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # The Bored Villain: Dungeon Designs and Artistic Hobbies
 
 ## Concept

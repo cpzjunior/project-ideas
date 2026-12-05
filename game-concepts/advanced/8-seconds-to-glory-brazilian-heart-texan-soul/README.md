@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # 8 Seconds to Glory: Brazilian Heart, Texan Soul
 
 ## Concept

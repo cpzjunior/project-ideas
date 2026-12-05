@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma de Curadoria e Distribuição de Ofertas Regionais de Games
 
 ## Descrição

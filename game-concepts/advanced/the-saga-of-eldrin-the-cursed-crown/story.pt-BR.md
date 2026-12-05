@@ -1,3 +1,6 @@
+| 🇺🇸 [en](story.md) | 🇧🇷 [pt-BR](story.pt-BR.md) |
+|---|---|
+
 # A Saga de Eldrin
 
 ## Prólogo: A Guerra Sem Fim

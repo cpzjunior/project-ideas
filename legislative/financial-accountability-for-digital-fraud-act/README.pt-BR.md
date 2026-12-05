@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Lei de Responsabilização Financeira por Fraudes Digitais
 
 Status: Ideia em construção

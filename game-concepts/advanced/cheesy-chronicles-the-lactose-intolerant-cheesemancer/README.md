@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Cheesy Chronicles: The Lactose-Intolerant Cheesemancer
 
 ## Concept

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Lei de Neutralidade Geopolítica e Paz Internacional
 
 ## 1. Ideia

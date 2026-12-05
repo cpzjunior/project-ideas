@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Industrial Ascendance: A Nobody's Rise to Prosperity
 
 ## Conceito

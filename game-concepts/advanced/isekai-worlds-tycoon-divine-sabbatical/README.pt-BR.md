@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Isekai Worlds Tycoon: Divine Sabbatical
 
 ## Conceito

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Mecha Idols Brawl: Glitter, Gears & Guns
 
 ## Concept

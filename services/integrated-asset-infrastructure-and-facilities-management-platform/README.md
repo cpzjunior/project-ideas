@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Integrated Asset, Infrastructure, and Facilities Management Platform
 
 ## Description

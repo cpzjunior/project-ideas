@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Lei de Reorganização Federativa e Integração Territorial
 
 ## 1. Ideia

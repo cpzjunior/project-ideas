@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Modernização do FGTS como instrumento de proteção financeira e poupança
 
 ## 1. Ideia

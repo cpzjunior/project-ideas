@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Rede Colaborativa de Emergência e Resposta a Incidentes Cibernéticos
 
 ## Descrição

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Empresa de Tecnologia com Múltiplas Atividades-Fim
 
 ## Descrição

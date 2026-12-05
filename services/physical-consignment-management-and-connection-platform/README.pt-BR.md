@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma de Gestão e Conexão de Consignação Física
 
 ## Descrição

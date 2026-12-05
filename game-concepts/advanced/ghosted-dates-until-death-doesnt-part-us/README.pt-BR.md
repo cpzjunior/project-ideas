@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Ghosted Dates: Until Death Doesn't Part Us
 
 ## Conceito

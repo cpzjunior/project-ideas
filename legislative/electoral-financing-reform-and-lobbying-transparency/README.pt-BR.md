@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Reforma do Financiamento Eleitoral e Transparência do Lobby
 
 ## 1. Ideia

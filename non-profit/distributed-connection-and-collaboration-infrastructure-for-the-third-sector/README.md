@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Distributed Connection and Collaboration Infrastructure for the Third Sector
 
 ## Description

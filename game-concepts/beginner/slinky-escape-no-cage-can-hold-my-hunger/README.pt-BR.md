@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Slinky Escape: No Cage Can Hold My Hunger
 
 ## Conceito

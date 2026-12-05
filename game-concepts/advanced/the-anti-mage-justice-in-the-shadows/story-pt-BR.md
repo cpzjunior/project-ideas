@@ -1,3 +1,6 @@
+| 🇺🇸 [en](story.md) | 🇧🇷 [pt-BR](story.pt-BR.md) |
+|---|---|
+
 # O Anti-Mago: A História
 
 ## Introdução

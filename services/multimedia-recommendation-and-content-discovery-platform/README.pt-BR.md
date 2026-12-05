@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma de Recomendação Multimídia e Descoberta de Conteúdo
 
 ## Descrição

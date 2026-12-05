@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # National Program to Incentivize Small Businesses and Entrepreneurship
 
 ## 1. Idea

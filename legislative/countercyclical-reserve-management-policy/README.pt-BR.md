@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Política de Gestão Contracíclica das Reservas Internacionais
 
 ## 1. Ideia

@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Lei de Prevenção ao Abuso da Prescrição e de Preservação da Justiça
 
 ## 1. Ideia

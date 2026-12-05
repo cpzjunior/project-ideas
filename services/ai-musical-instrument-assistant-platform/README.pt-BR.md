@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma de Assistentes Musicais Inteligentes para Instrumentistas
 
 ## Descrição

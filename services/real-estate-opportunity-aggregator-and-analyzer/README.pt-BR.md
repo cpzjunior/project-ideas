@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Agregador e Analisador de Oportunidades Imobiliárias
 
 ## Descrição

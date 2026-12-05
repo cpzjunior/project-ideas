@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Programa Nacional de Atração e Integração de Imigrantes
 
 ## 1. Ideia

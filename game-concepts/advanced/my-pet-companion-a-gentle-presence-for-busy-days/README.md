@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # My Pet Companion: A Gentle Presence For Busy Days
 
 ## Concept

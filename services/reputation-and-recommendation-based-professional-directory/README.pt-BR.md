@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Diretório de Profissionais Baseado em Reputação e Recomendações
 
 ## Descrição

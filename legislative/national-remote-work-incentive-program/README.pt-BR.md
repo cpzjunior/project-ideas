@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Programa Nacional de Incentivo ao Home Office
 
 ## 1. Ideia

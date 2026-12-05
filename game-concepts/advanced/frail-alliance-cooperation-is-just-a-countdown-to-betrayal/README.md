@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Frail Alliance: Cooperation is Just a Countdown to Betrayal
 
 ## Concept

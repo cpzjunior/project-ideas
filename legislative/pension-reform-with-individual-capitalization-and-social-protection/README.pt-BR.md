@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Reforma Previdenciária com Capitalização Individual e Proteção Social
 
 ## 1. Ideia

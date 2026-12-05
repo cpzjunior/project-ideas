@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Lei de Recuperação Patrimonial e Responsabilização por Corrupção
 
 ## 1. Ideia

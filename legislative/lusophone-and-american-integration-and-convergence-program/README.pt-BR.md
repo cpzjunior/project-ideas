@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Programa de Integração e Convergência Lusófona e Americana
 
 ## 1. Ideia

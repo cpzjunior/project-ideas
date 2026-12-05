@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Corporate Breach: Infiltrate, Disguise, Steal
 
 ## Concept

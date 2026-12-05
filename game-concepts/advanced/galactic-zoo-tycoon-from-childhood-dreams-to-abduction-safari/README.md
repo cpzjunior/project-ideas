@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Galactic Zoo Tycoon: From Childhood Dreams to Abduction Safari
 
 ## Concept

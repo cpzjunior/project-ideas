@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Trebucket Siege: Ballistic Warfare in Motion
 
 ## Conceito

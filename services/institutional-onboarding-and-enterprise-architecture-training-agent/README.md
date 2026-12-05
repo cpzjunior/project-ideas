@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Institutional Onboarding and Enterprise Architecture Training Agent
 
 ## Description

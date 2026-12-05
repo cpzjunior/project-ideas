@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Hidden in Sight: Every Pulse Reveals a Predator
 
 ## Conceito

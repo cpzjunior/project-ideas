@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Junior Episode Director: 5 Minutes to Glory, One Frame to Lame
 
 ## Conceito

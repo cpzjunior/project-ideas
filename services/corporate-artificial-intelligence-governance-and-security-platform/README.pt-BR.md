@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma Corporativa de Governança e Segurança de Inteligência Artificial
 
 ## Descrição

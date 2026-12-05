@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Crypto Asset Market Manipulation Prevention Act
 
 ## 1. Idea

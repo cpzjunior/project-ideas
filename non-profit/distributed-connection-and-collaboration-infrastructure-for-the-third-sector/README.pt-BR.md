@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Infraestrutura Distribuída de Conexão e Colaboração para o Terceiro Setor
 
 ## Descrição

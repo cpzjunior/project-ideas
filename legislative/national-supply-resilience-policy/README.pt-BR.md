@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Política Nacional de Resiliência do Abastecimento
 
 ## 1. Ideia

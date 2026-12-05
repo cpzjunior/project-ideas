@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Plataforma Inteligente de Recrutamento e Gestão Contínua de Talentos
 
 ## Descrição

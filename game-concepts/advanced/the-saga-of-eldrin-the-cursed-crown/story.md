@@ -1,3 +1,6 @@
+| 🇺🇸 [en](story.md) | 🇧🇷 [pt-BR](story.pt-BR.md) |
+|---|---|
+
 # The Saga of Eldrin
 
 ## Prologue: The Endless War
