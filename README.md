@@ -19,6 +19,12 @@ Ideas are organized into different categories:
 | [non-profit](non-profit/) | Social impact and non-profit initiatives and projects. |
 | [services](services/) | Service concepts and proposals. |
 
+## AI-assisted idea creation
+
+The [.skills](.skills/) folder contains skills that AI models can use to create and document new project ideas following the conventions of this repository. These skills guide category selection, document structure, bilingual writing, and validation.
+
+The classification of ideas is dynamic: each category folder contains a `CATEGORY.md` file that describes what belongs in that category and which structure or variant should be used for new ideas. Models discover the available categories and read their respective `CATEGORY.md` files instead of relying on a fixed list. To add a new category, create a folder, add its `CATEGORY.md`, and include the category in the table above.
+
 ## Philosophy
 
 The ideas documented here are starting points, not definitive specifications. They can be freely explored, questioned, adapted, combined, and developed.

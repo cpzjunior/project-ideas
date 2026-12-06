@@ -19,6 +19,12 @@ As ideias estão organizadas em diferentes categorias:
 | [non-profit](non-profit/) | Iniciativas e projetos de impacto social e sem fins lucrativos. |
 | [services](services/) | Conceitos e propostas de serviços. |
 
+## Criação de ideias assistida por IA
+
+A pasta [.skills](.skills/) contém skills que podem ser usadas pelos modelos de IA para criar e documentar novas ideias de projetos seguindo as convenções deste repositório. Essas skills orientam a seleção de categorias, a estrutura dos documentos, a escrita bilíngue e a validação.
+
+A classificação das ideias é dinâmica: cada pasta de categoria contém um arquivo `CATEGORY.md` que descreve o que pertence à categoria e qual estrutura ou variante deve ser usada para novas ideias. Os modelos descobrem as categorias disponíveis e leem os respectivos arquivos `CATEGORY.md`, em vez de dependerem de uma lista fixa. Para adicionar uma nova categoria, basta criar uma pasta, adicionar seu `CATEGORY.md` e incluir a categoria na tabela acima.
+
 ## Filosofia
 
 As ideias aqui documentadas são pontos de partida, não especificações definitivas. Elas podem ser exploradas, questionadas, adaptadas, combinadas e desenvolvidas livremente.
