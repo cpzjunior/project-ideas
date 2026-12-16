@@ -168,3 +168,67 @@ A nomeação encerra uma etapa da vida de Alden, mas não resolve a contradiçã
 A questão já não é apenas o que Alden fará com o poder que conquistou, mas se conseguirá aceitar os limites necessários para exercê-lo. A anti-magia continua dentro dele, assim como a convicção de que alguém precisa agir quando as instituições falham. Resta saber se Alden será capaz de construir uma estrutura na qual ninguém precise estar acima das regras ou se, diante das primeiras dificuldades, voltará a acreditar que somente ele possui a competência necessária para decidir quando elas devem ser ignoradas.
 
 Aquele que passou a vida combatendo a impunidade chegou ao topo. Agora precisa descobrir se é capaz de responder pelas próprias decisões.
+
+## A influência da entidade
+
+A nomeação como arquimago representava uma oportunidade para Alden recomeçar. Ele havia conquistado uma posição que lhe permitiria promover mudanças sem depender das atividades clandestinas que marcaram sua trajetória. Entretanto, havia um problema que nenhuma conquista seria capaz de resolver: o pacto firmado com a criatura encontrada na masmorra.
+
+Durante anos, a entidade permaneceu relativamente silenciosa. Sua presença se manifestava ocasionalmente, sobretudo nos momentos de exaustão ou quando Alden recorria intensamente à anti-magia. Com o tempo, porém, essas interferências se tornaram mais frequentes. Pensamentos que antes lhe pareceriam absurdos começaram a surgir com naturalidade, acompanhados de uma irritação crescente diante de qualquer oposição.
+
+A entidade não precisava ordenar que Alden agisse. Bastava alimentar seus ressentimentos, distorcer suas percepções e reforçar a ideia de que determinadas pessoas representavam obstáculos que precisavam ser eliminados. Pequenas divergências passaram a ser interpretadas como afrontas, enquanto erros alheios despertavam nele uma vontade desproporcional de punição. Gradualmente, Alden começou a perder a capacidade de distinguir suas próprias convicções das ideias que a criatura introduzia em sua mente.
+
+Sua família foi a primeira a perceber a mudança. Aqueles que o conheciam desde a infância notaram sua impaciência, seus acessos de raiva e o distanciamento que passou a demonstrar mesmo na companhia das pessoas mais próximas. As tentativas de conversar apenas agravavam a situação. Alden sentia-se constantemente questionado e, por vezes, interpretava a preocupação de seus familiares como uma tentativa de controlar suas decisões.
+
+O mais assustador, entretanto, era perceber que começava a desejar o desaparecimento daqueles que insistiam em confrontá-lo. Em determinado momento, chegou a considerar seriamente a possibilidade de matar um integrante de sua própria família. Não havia qualquer justificativa para aquele pensamento. A pessoa não representava uma ameaça, tampouco havia cometido alguma injustiça. Era simplesmente alguém que o amava e temia pelo que ele estava se tornando.
+
+Alden compreendeu que havia perdido o controle sobre algo muito mais importante do que seus poderes. Pela primeira vez, sentiu medo da criatura com a qual havia estabelecido um pacto. Não podia mais confiar nos próprios pensamentos e, sobretudo, não podia permitir que sua família continuasse exposta àquilo em que estava se transformando.
+
+## A prisão do arquimago
+
+Convencido de que precisava ser afastado de todos, Alden decidiu se entregar às autoridades. Confessou parte de seus crimes, incluindo os assassinatos cometidos durante sua atuação clandestina, e reconheceu que havia utilizado sua posição para contornar as próprias instituições que deveria proteger. Também deixou claro que representava um perigo e que precisava ser impedido de continuar exercendo suas funções.
+
+A revelação provocou uma crise em Veridion. O homem que havia sido apresentado como uma alternativa para restaurar a confiança nas instituições era, na verdade, responsável por crimes que contradiziam tudo aquilo que dizia defender. Aurelius recebeu a notícia com incredulidade. Durante anos, havia considerado Alden um dos poucos indivíduos em quem poderia confiar. Descobrir que o próprio arquimago responsável por combater a corrupção havia recorrido aos mesmos mecanismos de impunidade representava uma decepção profunda.
+
+Apesar das acusações, Alden não ofereceu resistência à prisão. As autoridades mobilizaram alguns dos magos mais poderosos de Veridion para garantir sua contenção. Barreiras foram erguidas, artefatos especiais foram utilizados e sua capacidade de canalizar magia foi limitada por mecanismos desenvolvidos para manter prisioneiros particularmente perigosos.
+
+Durante os primeiros dias, as medidas pareceram funcionar. Logo, porém, as estruturas começaram a apresentar falhas. Os artefatos perdiam sua eficácia, as barreiras se desfaziam e a presença de Alden comprometia progressivamente os próprios mecanismos utilizados para mantê-lo preso. Sua anti-magia tornava praticamente inútil qualquer tentativa convencional de contenção.
+
+Alden percebeu que, cedo ou tarde, conseguiria escapar. Mais importante, compreendeu que nenhuma prisão de Veridion seria capaz de mantê-lo isolado indefinidamente. Se permanecesse livre, poderia voltar a colocar outras pessoas em perigo. Se continuasse preso, eventualmente conseguiria romper as barreiras. Não havia instituição ou autoridade capaz de resolver o problema que ele próprio havia criado.
+
+Foi então que decidiu retornar ao lugar onde tudo havia começado.
+
+## O último retorno
+
+A masmorra permanecia isolada, evitada pela maioria dos aventureiros que conheciam sua natureza. Alden acreditava que aquele era o único lugar onde ainda poderia enfrentar a entidade em condições minimamente favoráveis. Afinal, fora ali que havia encontrado a criatura e estabelecido o pacto que transformara sua vida.
+
+Antes de partir, deixou registros sobre seus crimes, suas capacidades e os acontecimentos relacionados à entidade. Não queria que sua história fosse esquecida nem que suas ações fossem interpretadas como uma tentativa de escapar da responsabilização. Queria apenas garantir que ninguém repetisse seu erro.
+
+Ao chegar à masmorra, percebeu que a presença da criatura havia se intensificado. O ambiente parecia responder à sua aproximação, e as manifestações mágicas que antes acompanhavam o pacto haviam adquirido características desconhecidas. A entidade, que durante anos se comunicara por meio de pensamentos e impulsos, finalmente revelou a extensão de suas intenções.
+
+Alden descobriu que o acordo nunca havia representado uma simples troca de poder por energia. Enquanto ele utilizava a anti-magia para alcançar seus objetivos, a criatura aprendia sobre aquele mundo. Observava suas instituições, sua organização política, suas estruturas militares e as relações que mantinham sua sociedade funcionando. Cada conflito, cada investigação e cada utilização de seus poderes haviam contribuído para esse aprendizado.
+
+A entidade não precisava mais de Alden para compreender Veridion. O pacto havia permitido que ela conhecesse o mundo por intermédio de alguém que possuía acesso a informações e experiências que dificilmente obteria por outros meios. Mais do que isso, havia encontrado nele um instrumento para explorar as fraquezas humanas. O ressentimento, a ambição e a necessidade de controle que acompanhavam Alden desde a infância tornaram-se elementos fundamentais para sua transformação.
+
+Alden finalmente compreendeu que nunca estivera no controle daquela relação. Acreditava estar utilizando a criatura para corrigir as injustiças que encontrava, quando, na realidade, havia contribuído para preparar algo muito maior do que poderia imaginar.
+
+Arrependido, decidiu encerrar sua participação naquela história. Utilizando seus conhecimentos sobre a anti-magia, iniciou um ritual para selar definitivamente a entrada da masmorra. Sabia que talvez não fosse suficiente, mas esperava que a barreira impedisse a criatura de alcançar o restante do mundo.
+
+Depois de concluir o ritual, Alden tomou a decisão de tirar a própria vida. Acreditava que a morte do hospedeiro encerraria o vínculo e impediria que a entidade continuasse utilizando seu corpo e seus poderes. Não havia mais nada que pudesse oferecer àqueles que havia colocado em perigo. Sua última esperança era que, ao menos dessa vez, sua decisão impedisse uma nova tragédia.
+
+Morreu sem saber se havia conseguido.
+
+## O nascimento do demônio
+
+Por algum tempo, a masmorra permaneceu em silêncio. As barreiras continuavam intactas e nenhum sinal da presença da criatura foi identificado fora de seus limites. Para aqueles que investigaram o desaparecimento de Alden, o local passou a representar seu provável destino. O arquimago havia desaparecido, e com ele parecia ter desaparecido também a ameaça que representava.
+
+Entretanto, a entidade continuava viva.
+
+A morte de Alden não representou uma derrota, mas o fim de uma dependência. Durante todos aqueles anos, a criatura havia acumulado conhecimento suficiente para compreender aquele mundo e desenvolver os meios necessários para agir nele. O pacto havia sido apenas uma etapa de sua transformação, e o hospedeiro já não era necessário.
+
+A estrutura da masmorra começou a se modificar. As antigas inscrições perderam o significado, as paredes estremeceram e uma energia desconhecida tomou conta do ambiente. A entidade abandonou a forma limitada que havia mantido durante todo aquele tempo e assumiu uma aparência semelhante à de um demônio, muito diferente de qualquer criatura conhecida pelos habitantes de Veridion.
+
+Ao perceber o selo construído por Alden, começou a rir. Não havia indignação ou desespero em sua reação, apenas divertimento diante da ingenuidade daquele que acreditara compreender as consequências do pacto. Alden havia passado anos tentando controlar seu destino e o das pessoas ao seu redor. No fim, acreditara que poderia aprisionar uma criatura cuja verdadeira natureza jamais chegou a compreender.
+
+O selo ainda representava uma barreira, mas não seria suficiente para detê-la indefinidamente. A entidade havia aprendido que aquele mundo possuía muito mais possibilidades do que imaginara quando chegou. Conhecia suas instituições, suas disputas e suas fragilidades. Sabia onde encontrar poder e como utilizá-lo para alcançar seus objetivos.
+
+A era de Alden havia terminado. Para a entidade, estava apenas começando o momento pelo qual havia esperado durante todos aqueles anos: a conquista daquele mundo.
