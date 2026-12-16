@@ -168,3 +168,67 @@ His appointment marks the end of one stage of Alden's life, but it does not reso
 The question is no longer simply what Alden will do with the power he has acquired, but whether he will be able to accept the limits necessary to exercise it. Anti-magic remains within him, as does the conviction that someone must act when institutions fail. What remains to be seen is whether Alden will be capable of building a structure in which no one needs to stand above the rules or whether, when faced with the first difficulties, he will once again believe that only he has the competence to decide when they should be ignored.
 
 The man who spent his life fighting impunity has reached the top. Now he must discover whether he can answer for his own decisions.
+
+## The Entity's Influence
+
+Being appointed Archmage represented an opportunity for Alden to start over. He had earned a position that would allow him to bring about change without relying on the clandestine activities that had defined his past. However, there was a problem that no achievement could resolve: the pact he had made with the creature he encountered in the dungeon.
+
+For years, the entity had remained relatively silent. Its presence manifested occasionally, particularly during moments of exhaustion or when Alden made extensive use of anti-magic. Over time, however, these intrusions became more frequent. Thoughts that would once have seemed absurd to him began to feel natural, accompanied by growing irritation whenever someone opposed him.
+
+The entity did not need to command Alden to act. It merely had to fuel his resentment, distort his perceptions, and reinforce the idea that certain people were obstacles that needed to be eliminated. Minor disagreements came to be interpreted as personal affronts, while the mistakes of others provoked an excessive desire to punish them. Gradually, Alden began losing the ability to distinguish his own convictions from the ideas the creature planted in his mind.
+
+His family was the first to notice the change. Those who had known him since childhood recognized his impatience, his outbursts of anger, and the growing distance he maintained even in the company of those closest to him. Attempts to talk to him only made matters worse. Alden constantly felt challenged and sometimes interpreted his family's concern as an attempt to control his decisions.
+
+What frightened him most, however, was realizing that he was beginning to wish for the disappearance of those who insisted on confronting him. At one point, he seriously considered killing a member of his own family. There was no justification for such a thought. That person posed no threat and had committed no wrongdoing. They were simply someone who loved him and feared what he was becoming.
+
+Alden realized that he had lost control over something far more important than his powers. For the first time, he was afraid of the creature with which he had made a pact. He could no longer trust his own thoughts and, above all, he could not allow his family to remain exposed to what he was turning into.
+
+## The Archmage's Imprisonment
+
+Convinced that he needed to be kept away from everyone, Alden decided to surrender to the authorities. He confessed to some of his crimes, including the murders committed during his clandestine activities, and acknowledged that he had used his position to circumvent the very institutions he was supposed to protect. He also made it clear that he was a danger and needed to be prevented from continuing in his role.
+
+The revelation sparked a crisis in Veridion. The man who had been presented as an alternative to restoring public trust in its institutions was, in fact, responsible for crimes that contradicted everything he claimed to stand for. Aurelius received the news with disbelief. For years, he had considered Alden one of the few people he could truly trust. Discovering that the very Archmage responsible for fighting corruption had resorted to the same mechanisms of impunity represented a profound disappointment.
+
+Despite the accusations, Alden offered no resistance to his arrest. The authorities summoned some of Veridion's most powerful mages to ensure his containment. Barriers were erected, special artifacts were deployed, and his ability to channel magic was restricted using mechanisms designed to hold particularly dangerous prisoners.
+
+For the first few days, the measures appeared to work. Soon, however, the structures began to fail. The artifacts lost their effectiveness, the barriers began to crumble, and Alden's presence progressively compromised the very mechanisms designed to keep him imprisoned. His anti-magic made virtually every conventional containment method useless.
+
+Alden realized that sooner or later, he would escape. More importantly, he understood that no prison in Veridion could hold him indefinitely. If he remained free, he could once again put others in danger. If he remained imprisoned, he would eventually break through the barriers. No institution or authority could solve the problem he had created himself.
+
+It was then that he decided to return to the place where it had all begun.
+
+## The Final Return
+
+The dungeon remained isolated, avoided by most adventurers familiar with its nature. Alden believed it was the only place where he could still confront the entity under remotely favorable conditions. After all, it was there that he had encountered the creature and made the pact that had changed his life.
+
+Before leaving, he documented his crimes, his abilities, and the events surrounding the entity. He did not want his story to be forgotten, nor did he want his actions to be interpreted as an attempt to escape accountability. He simply wanted to ensure that no one else repeated his mistake.
+
+Upon reaching the dungeon, he realized that the creature's presence had grown stronger. The environment seemed to respond to his approach, and the magical manifestations that had once accompanied the pact had taken on unfamiliar characteristics. The entity, which had communicated through thoughts and impulses for years, finally revealed the full extent of its intentions.
+
+Alden discovered that the agreement had never been a simple exchange of power for energy. While he used anti-magic to achieve his goals, the creature was learning about that world. It observed its institutions, political organization, military structures, and the relationships that kept its society functioning. Every conflict, every investigation, and every use of his powers had contributed to this knowledge.
+
+The entity no longer needed Alden to understand Veridion. The pact had allowed it to learn about the world through someone with access to information and experiences it would have struggled to obtain by other means. More importantly, it had found a way to exploit human weaknesses. The resentment, ambition, and need for control that had accompanied Alden since childhood had become essential elements in its transformation.
+
+Alden finally understood that he had never been in control of their relationship. He had believed he was using the creature to correct the injustices he encountered, when in reality, he had helped prepare something far greater than he could have imagined.
+
+Filled with regret, he decided to put an end to his involvement in that story. Using his knowledge of anti-magic, he began a ritual to permanently seal the entrance to the dungeon. He knew it might not be enough, but hoped the barrier would prevent the creature from reaching the rest of the world.
+
+After completing the ritual, Alden made the decision to take his own life. He believed that the host's death would sever the bond and prevent the entity from continuing to use his body and powers. There was nothing left he could offer those he had endangered. His final hope was that, at least this time, his decision would prevent another tragedy.
+
+He died without knowing whether he had succeeded.
+
+## The Birth of the Demon
+
+For a time, the dungeon remained silent. The barriers held, and no sign of the creature's presence was detected beyond its boundaries. To those who investigated Alden's disappearance, the place became his presumed final resting place. The Archmage had vanished, and with him, the threat he represented seemed to have vanished as well.
+
+However, the entity was still alive.
+
+Alden's death was not a defeat, but the end of a dependency. Over all those years, the creature had accumulated enough knowledge to understand that world and develop the means necessary to act within it. The pact had been merely one stage of its transformation, and the host was no longer needed.
+
+The structure of the dungeon began to change. The ancient inscriptions lost their meaning, the walls trembled, and an unknown energy spread throughout the environment. The entity abandoned the limited form it had maintained for so long and assumed an appearance resembling that of a demon, unlike any creature known to the inhabitants of Veridion.
+
+Upon seeing the seal Alden had constructed, it began to laugh. There was no indignation or despair in its reaction, only amusement at the naivety of someone who had believed he understood the consequences of the pact. Alden had spent years trying to control his own fate and that of those around him. In the end, he had believed he could imprison a creature whose true nature he had never fully understood.
+
+The seal still presented an obstacle, but it would not be enough to hold the entity indefinitely. It had learned that the world held far more possibilities than it had imagined upon arriving. It knew its institutions, its conflicts, and its weaknesses. It knew where to find power and how to use it to achieve its goals.
+
+Alden's era had come to an end. For the entity, the moment it had waited for all those years was only just beginning: the conquest of that world.
