@@ -7,6 +7,8 @@ Uma biblioteca aberta de ideias, conceitos e propostas de projetos em diferentes
 
 Este repositório reúne pensamentos, oportunidades, conceitos e propostas que podem servir como ponto de partida para novos projetos, experimentações e iniciativas. Seu objetivo é documentar ideias, estimular a criatividade e compartilhar conhecimento, oferecendo inspiração para pessoas interessadas em transformar conceitos em realidade.
 
+Pesquise as ideias por título ou descrição em [cpzjunior.github.io/pt-br/ideias](https://cpzjunior.github.io/pt-br/ideias/).
+
 ## Categorias
 
 As ideias estão organizadas em diferentes categorias:

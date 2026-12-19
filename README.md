@@ -7,6 +7,8 @@ An open library of project ideas, concepts, and proposals across different domai
 
 This repository brings together thoughts, opportunities, concepts, and proposals that can serve as starting points for new projects, experiments, and initiatives. Its purpose is to document ideas, stimulate creativity, and share knowledge, providing inspiration for people interested in turning concepts into reality.
 
+Search the ideas by title or description at [cpzjunior.github.io/ideas](https://cpzjunior.github.io/ideas/).
+
 ## Categories
 
 Ideas are organized into different categories:
