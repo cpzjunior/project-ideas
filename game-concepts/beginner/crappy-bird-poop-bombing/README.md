@@ -27,3 +27,7 @@ Beat your own high score, improve bombing accuracy, climb the global leaderboard
 
 - Endless runner games.
 - Flappy Bird.
+
+## Implementations
+
+- [Crappy Bird: Poop Bombing](https://github.com/cpzjunior/crappy-bird), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

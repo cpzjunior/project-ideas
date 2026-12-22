@@ -27,3 +27,7 @@ Superar o próprio recorde, melhorar a precisão dos lançamentos, subir no rank
 
 - Jogos endless runner.
 - Flappy Bird.
+
+## Implementações
+
+- [Crappy Bird: Poop Bombing](https://github.com/cpzjunior/crappy-bird), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

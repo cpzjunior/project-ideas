@@ -27,3 +27,7 @@ Vencer todas as etapas do circuito mundial, superar os diferentes adversários e
 ## Referências
 
 - Pong.
+
+## Implementações
+
+- [Paddle Grand Master](https://github.com/cpzjunior/paddle-grand-master), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

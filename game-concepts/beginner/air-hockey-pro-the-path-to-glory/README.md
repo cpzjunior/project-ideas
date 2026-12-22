@@ -32,3 +32,7 @@ Start as an amateur player, earn recognition in the competitive scene, overcome 
 - Traditional Air Hockey.
 - Sports games featuring career progression.
 - Stories of amateur athletes rising to the professional level.
+
+## Implementations
+
+- [Air Hockey Pro](https://github.com/cpzjunior/air-hockey-pro), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

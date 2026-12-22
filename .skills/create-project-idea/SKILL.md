@@ -45,6 +45,13 @@ Used when `CATEGORY.md` defines none:
 
 Subsections, lists, tables and a concrete usage example are welcome when they clarify the idea. Match the reference's Markdown conventions.
 
+## Optional section: implementations
+
+`## Implementações` (`## Implementations` in English) lists projects that implement the idea. It is always the last section, in any category.
+
+- Include it only when the user provides a real repository. Otherwise omit it, even if the reference document has it.
+- One line per project: `- [Name](repository URL), por [user](profile URL): main technologies.` In English, use `by`.
+
 ## Writing rules (all categories)
 
 - Write in Brazilian Portuguese.

@@ -28,6 +28,18 @@ Para mudanças maiores, recomendamos abrir uma Issue antes de iniciar o trabalho
 
 O idioma original do projeto é o português brasileiro (`pt-BR`). Traduções devem preservar o significado do conteúdo original.
 
+## Implementações
+
+Transformou uma ideia em projeto? Envie um Pull Request adicionando-o à seção `## Implementações`, no final do `README.pt-BR.md` da ideia, e a `## Implementations`, no `README.md`. Crie a seção se ela não existir.
+
+Use uma linha por implementação:
+
+```markdown
+- [Nome do projeto](https://github.com/usuario/repositorio), por [usuario](https://github.com/usuario): principais tecnologias.
+```
+
+O repositório deve ser público e dar crédito à ideia original, com um link para ela.
+
 ## Pull Requests
 
 Todo Pull Request deve apresentar:

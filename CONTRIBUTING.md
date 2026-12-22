@@ -28,6 +28,18 @@ For larger changes, we recommend opening an Issue before getting started.
 
 The project's primary language is Brazilian Portuguese (`pt-BR`). Translations should preserve the meaning of the original content.
 
+## Implementations
+
+Have you turned an idea into a project? Submit a Pull Request adding it to the `## Implementations` section, at the end of the idea's `README.md`, and to `## Implementações`, in `README.pt-BR.md`. Create the section if it does not exist.
+
+Use one line per implementation:
+
+```markdown
+- [Project name](https://github.com/user/repository), by [user](https://github.com/user): main technologies.
+```
+
+The repository must be public and credit the original idea with a link to it.
+
 ## Pull Requests
 
 Every Pull Request should include:

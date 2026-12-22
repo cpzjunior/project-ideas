@@ -31,3 +31,7 @@ Survive for as long as possible, consume objects throughout the house, and avoid
 
 - Snake.
 - Chase and survival games set in enclosed environments.
+
+## Implementations
+
+- [Slinky Escape](https://github.com/cpzjunior/slinky-escape), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

@@ -32,3 +32,7 @@ Começar como um jogador amador, conquistar reconhecimento no cenário competiti
 - Air Hockey tradicional.
 - Jogos de esporte com progressão de carreira.
 - Narrativas de ascensão de atletas amadores ao cenário profissional.
+
+## Implementações
+
+- [Air Hockey Pro](https://github.com/cpzjunior/air-hockey-pro), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

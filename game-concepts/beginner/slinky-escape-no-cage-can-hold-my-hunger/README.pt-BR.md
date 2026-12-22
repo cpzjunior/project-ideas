@@ -31,3 +31,7 @@ Sobreviver pelo maior tempo possível, consumir objetos pela casa e evitar ser c
 
 - Snake.
 - Jogos de perseguição e sobrevivência em ambientes fechados.
+
+## Implementações
+
+- [Slinky Escape](https://github.com/cpzjunior/slinky-escape), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).
