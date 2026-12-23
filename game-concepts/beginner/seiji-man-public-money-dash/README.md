@@ -29,3 +29,7 @@ Collect as much money as possible, navigate the mazes without getting captured, 
 
 - Pac-Man.
 - Arcade chase-and-collect games.
+
+## Implementations
+
+- [Seiji-Man](https://github.com/cpzjunior/seiji-man), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

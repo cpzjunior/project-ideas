@@ -29,3 +29,7 @@ Arrecadar o máximo possível de dinheiro, percorrer os labirintos sem ser captu
 
 - Pac-Man.
 - Jogos de arcade de perseguição e coleta.
+
+## Implementações
+
+- [Seiji-Man](https://github.com/cpzjunior/seiji-man), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).
