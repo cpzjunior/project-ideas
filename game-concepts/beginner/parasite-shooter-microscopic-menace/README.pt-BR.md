@@ -29,3 +29,7 @@ Avançar de órgão em órgão, evoluir o parasita e superar as defesas do organ
 
 - Jogos de ação e tiro com progressão por fases.
 - Jogos de evolução e aprimoramento de personagens.
+
+## Implementações
+
+- [Parasite Shooter](https://github.com/cpzjunior/parasite-shooter), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

@@ -30,3 +30,7 @@ Plot a safe route between the starting point and the destination of each mission
 
 - Minesweeper.
 - Strategy and logical deduction games.
+
+## Implementations
+
+- [Minezone Pathfinder](https://github.com/cpzjunior/minezone-pathfinder), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

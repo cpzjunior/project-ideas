@@ -29,3 +29,7 @@ Progress from one organ to another, evolve the parasite, and overcome the body's
 
 - Action and shooter games with level-based progression.
 - Character evolution and upgrade games.
+
+## Implementations
+
+- [Parasite Shooter](https://github.com/cpzjunior/parasite-shooter), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

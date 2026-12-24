@@ -30,3 +30,7 @@ Traçar uma rota segura entre o ponto de partida e o destino de cada missão, ut
 
 - Minesweeper (Campo Minado).
 - Jogos de estratégia e dedução lógica.
+
+## Implementações
+
+- [Minezone Pathfinder](https://github.com/cpzjunior/minezone-pathfinder), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).
