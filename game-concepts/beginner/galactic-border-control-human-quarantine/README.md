@@ -31,3 +31,7 @@ Ensure that Earth remains isolated, preventing the smuggling of alien technologi
 - Not Tonight
 - Beholder
 - Inspection and bureaucratic management simulators.
+
+## Implementations
+
+- [Galactic Border Control](https://github.com/cpzjunior/galactic-border-control), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

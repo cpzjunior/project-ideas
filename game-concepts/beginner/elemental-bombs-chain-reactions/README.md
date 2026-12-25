@@ -31,3 +31,7 @@ Explore the possibilities of elemental bombs to solve each arena's challenges, d
 
 - Bomberman.
 - Physics-based puzzle games featuring chain reactions.
+
+## Implementations
+
+- [Elemental Bombs](https://github.com/cpzjunior/elemental-bombs), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

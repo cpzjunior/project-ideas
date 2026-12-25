@@ -27,3 +27,7 @@ Manage the Backrooms storeroom by keeping inventory organized, cataloging discov
 
 - Backrooms: liminal spaces, endless corridors, and inexplicable entities.
 - Inventory simulation and management games.
+
+## Implementations
+
+- [Infinite Backrooms Manager](https://github.com/cpzjunior/infinite-backrooms-manager), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

@@ -34,3 +34,7 @@ Participar do campeonato mundial de Extreme Ironing, superar as diferentes modal
 - Extreme Ironing e seu campeonato mundial
 - Esportes radicais
 - Simuladores de física e jogos de desafios
+
+## Implementações
+
+- [Extreme Ironing Championship](https://github.com/cpzjunior/extreme-ironing-championship), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

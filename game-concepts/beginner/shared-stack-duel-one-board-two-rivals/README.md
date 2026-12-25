@@ -30,3 +30,7 @@ Outlast the opponent by preventing a piece from exceeding the top of the board d
 
 - Tetris.
 - Competitive block-based puzzle games.
+
+## Implementations
+
+- [Shared Stack Duel](https://github.com/cpzjunior/shared-stack-duel), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

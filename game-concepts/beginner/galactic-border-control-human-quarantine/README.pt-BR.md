@@ -31,3 +31,7 @@ Garantir que a Terra permaneça isolada, impedindo o contrabando de tecnologias 
 - Not Tonight
 - Beholder
 - Simuladores de fiscalização e gerenciamento burocrático
+
+## Implementações
+
+- [Galactic Border Control](https://github.com/cpzjunior/galactic-border-control), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

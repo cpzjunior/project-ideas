@@ -28,3 +28,7 @@ Conquer enemy territories, expand your domain across the map, and overcome enemy
 
 - Risk.
 - Dice-based territorial conquest games.
+
+## Implementations
+
+- [Dice Conquest](https://github.com/cpzjunior/dice-conquest), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

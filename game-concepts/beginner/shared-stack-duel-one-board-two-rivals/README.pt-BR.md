@@ -30,3 +30,7 @@ Resistir por mais tempo que o adversário, evitando que uma peça ultrapasse o t
 
 - Tetris.
 - Jogos competitivos de puzzle baseados em blocos.
+
+## Implementações
+
+- [Shared Stack Duel](https://github.com/cpzjunior/shared-stack-duel), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

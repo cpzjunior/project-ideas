@@ -27,3 +27,7 @@ Administrar o almoxarifado das Backrooms, mantendo o estoque organizado, catalog
 
 - Backrooms: ambientação de espaços liminares, corredores intermináveis e entidades inexplicáveis.
 - Jogos de simulação e gerenciamento de estoque.
+
+## Implementações
+
+- [Infinite Backrooms Manager](https://github.com/cpzjunior/infinite-backrooms-manager), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

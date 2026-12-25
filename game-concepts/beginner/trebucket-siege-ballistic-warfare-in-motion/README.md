@@ -34,3 +34,7 @@ Destroy enemy fortifications, neutralize their defensive forces, and conquer the
 - Angry Birds.
 - Medieval siege games.
 - Physics-based destruction games.
+
+## Implementations
+
+- [Trebucket Siege](https://github.com/cpzjunior/trebucket-siege), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

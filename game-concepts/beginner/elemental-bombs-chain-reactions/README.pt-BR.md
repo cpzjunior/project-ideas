@@ -31,3 +31,7 @@ Explorar as possibilidades das bombas elementais para resolver os desafios de ca
 
 - Bomberman.
 - Jogos de puzzle baseados em física e reações em cadeia.
+
+## Implementações
+
+- [Elemental Bombs](https://github.com/cpzjunior/elemental-bombs), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

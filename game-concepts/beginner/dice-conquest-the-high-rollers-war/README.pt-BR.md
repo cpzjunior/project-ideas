@@ -28,3 +28,7 @@ Conquistar territórios adversários, expandir seu domínio pelo mapa e superar 
 
 - Risk.
 - Jogos de conquista territorial baseados em dados.
+
+## Implementações
+
+- [Dice Conquest](https://github.com/cpzjunior/dice-conquest), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

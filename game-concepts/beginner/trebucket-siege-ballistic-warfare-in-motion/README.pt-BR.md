@@ -34,3 +34,7 @@ Destruir as fortificações inimigas, neutralizar suas forças defensivas e conq
 - Angry Birds.
 - Jogos de cerco medieval.
 - Jogos de destruição baseada em física.
+
+## Implementações
+
+- [Trebucket Siege](https://github.com/cpzjunior/trebucket-siege), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

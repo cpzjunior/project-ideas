@@ -35,3 +35,7 @@ Infiltrar-se no edifício, explorar suas instalações, coletar pistas e identif
 - **Elevator Action:** movimentação lateral e vertical, exploração de edifícios e utilização de elevadores.
 - **Gunpoint:** infiltração 2D, furtividade e exploração de ambientes corporativos.
 - **Spy vs. Spy:** temática de espionagem, disfarces e confronto estratégico entre agentes.
+
+## Implementações
+
+- [The Counterspy](https://github.com/cpzjunior/the-counterspy), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).
