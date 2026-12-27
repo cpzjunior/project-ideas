@@ -1,7 +1,7 @@
 | 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
 |---|---|
 
-# Várzea Soccer: The Path to Glory
+# Várzea Soccer: Inglourious Ballers
 
 ## Concept
 
