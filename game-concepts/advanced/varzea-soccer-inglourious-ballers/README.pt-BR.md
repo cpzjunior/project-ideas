@@ -34,3 +34,7 @@ Disputar partidas de futebol de várzea, superar adversários e conquistar recon
 - Mario Strikers: futebol competitivo com elementos exagerados e situações caóticas.
 - Super Mario Soccer: abordagem acessível e divertida do futebol.
 - Mutant Football League: eventos imprevisíveis e interferências durante as partidas.
+
+## Implementações
+
+- [Varzea Soccer](https://github.com/cpzjunior/varzea-soccer), por [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).

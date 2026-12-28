@@ -34,3 +34,7 @@ Compete in street soccer matches, overcome opponents, and earn recognition withi
 - Mario Strikers: competitive soccer with exaggerated elements and chaotic situations.
 - Super Mario Soccer: an accessible and entertaining approach to soccer.
 - Mutant Football League: unpredictable events and interference during matches.
+
+## Implementations
+
+- [Varzea Soccer](https://github.com/cpzjunior/varzea-soccer), by [cpzjunior](https://github.com/cpzjunior): MonoGame (C#/.NET).
